@@ -1,7 +1,21 @@
-terminal Wiki
+~ / Terminal wiki / ~
 
-Made By: Paul Cannon Palacios
-Avadable language: English
-Current version: Beta
+Terminal version: Beta
 
-last edited 11/06/2022
+Last edited the file 11/06/2022 7:01Pm UTC+00:00
+
+Published: 11/06/2022 5:37Pm UTC+00:00
+
+This terminal is made by Paul Cannon Palacios, the main terminal purpose is a BETA command text editor, shows you the current time, shows you your IP address and it shows you some of your platform info.
+
+The terminal has been made "very" quick, the commands are very simple.
+
+Make a soundMaker")
+        print ("    Fix bugs")
+        print ("    Locate IP command line")
+        print ("    Add commands: locate IP, program.[program], pinWeb")
+All Versions:
+   Beta 1.0
+
+This is a screen shot of the Beta 1.0
+![Screenshot 2022-06-11 7 11 01 PM](https://user-images.githubusercontent.com/104153005/173197858-db83bafc-34f7-46cc-b721-eef6da5dc383.png)
