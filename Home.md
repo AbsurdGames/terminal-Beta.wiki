@@ -27,6 +27,6 @@ Beta 1.0
 ![image](https://user-images.githubusercontent.com/104153005/173198181-f3c0d183-ec7d-4610-8b6e-cebb4a1c38e4.png)
 
 Beta 1.1
-![image](https://user-images.githubusercontent.com/104153005/173198272-c2ed4878-c09e-4c46-b06b-b3fe297a6235.png)
+![image](https://user-images.githubusercontent.com/104153005/173199217-ae39eb50-bbfc-4b96-afd0-68e58b31ca1c.png)
 
 Thank you for reading my wiki!
