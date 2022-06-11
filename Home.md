@@ -24,7 +24,7 @@ All Versions:
 
 Screen shots:
 Beta 1.0
-![image](https://user-images.githubusercontent.com/104153005/173198134-ac5129f8-7e8d-4d8a-bc4f-dee5d8eff6ef.png)
+![image](https://user-images.githubusercontent.com/104153005/173198181-f3c0d183-ec7d-4610-8b6e-cebb4a1c38e4.png)
 
 Beta 1.1
 ![image](https://user-images.githubusercontent.com/104153005/173198115-1b7c63f0-b577-49cc-82a9-955072fcb2b4.png)
