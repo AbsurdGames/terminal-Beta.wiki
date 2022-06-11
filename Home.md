@@ -10,12 +10,17 @@ This terminal is made by Paul Cannon Palacios, the main terminal purpose is a BE
 
 The terminal has been made "very" quick, the commands are very simple.
 
-Make a soundMaker")
-        print ("    Fix bugs")
-        print ("    Locate IP command line")
-        print ("    Add commands: locate IP, program.[program], pinWeb")
+Plans for next update:
+Make a soundMaker
+Fix bugs
+Locate IP command line
+Add commands: locate IP, program.[program], pinWeb
+
+Added commands:
+https://www.[web].[domain] --> This will open the web that you typed
+
 All Versions:
-   Beta 1.0
+   Beta 1.1
 
 This is a screen shot of the Beta 1.0
 ![Screenshot 2022-06-11 7 11 01 PM](https://user-images.githubusercontent.com/104153005/173197858-db83bafc-34f7-46cc-b721-eef6da5dc383.png)
