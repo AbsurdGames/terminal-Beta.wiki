@@ -22,5 +22,9 @@ https://www.[web].[domain] --> This will open the web that you typed
 All Versions:
    Beta 1.1
 
-This is a screen shot of the Beta 1.0
-![Screenshot 2022-06-11 7 11 01 PM](https://user-images.githubusercontent.com/104153005/173197858-db83bafc-34f7-46cc-b721-eef6da5dc383.png)
+Screen shots:
+Beta 1.0
+![image](https://user-images.githubusercontent.com/104153005/173198134-ac5129f8-7e8d-4d8a-bc4f-dee5d8eff6ef.png)
+
+Beta 1.1
+![image](https://user-images.githubusercontent.com/104153005/173198115-1b7c63f0-b577-49cc-82a9-955072fcb2b4.png)
