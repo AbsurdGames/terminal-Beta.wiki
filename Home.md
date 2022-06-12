@@ -19,8 +19,7 @@ Add commands: locate IP, program.[program], pinWeb
 Added commands:
 https://www.[web].[domain] --> This will open the web that you typed
 
-All Versions:
-   Beta 1.1
+All Versions (Current is Beta 1.1):
 
 Screen shots:
 Beta 1.0
